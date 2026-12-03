@@ -1,0 +1,112 @@
+[
+  {
+    "enunciado": "Tienes una botella plástica PET de agua con restos de líquido adentro. ¿Qué debes hacer antes de depositarla en la caneca blanca?",
+    "opciones": [
+      "Depositarla así para no perder tiempo",
+      "Vaciarla, enjuagarla brevemente y escurrirla",
+      "Botarla en la caneca verde de orgánicos"
+    ],
+    "indiceCorrecta": 1,
+    "explicacion": "El líquido residual contamina otros materiales reciclables en la bolsa blanca y dificulta su aprovechamiento.",
+    "categoria": "PET"
+  },
+  {
+    "enunciado": "Acabas de pelar un banano. ¿En qué contenedor va la cáscara?",
+    "opciones": [
+      "Caneca blanca (aprovechables)",
+      "Caneca verde (orgánicos aprovechables)",
+      "Otro contenedor (no aprovechables)"
+    ],
+    "indiceCorrecta": 1,
+    "explicacion": "Las cáscaras de frutas y restos vegetales crudos son residuos orgánicos aprovechables ideales para compostaje.",
+    "categoria": "ORGANICO"
+  },
+  {
+    "enunciado": "Una servilleta usada y manchada con grasa de comida, ¿dónde debe ir?",
+    "opciones": [
+      "Caneca blanca porque es papel",
+      "Caneca verde porque tiene restos de comida",
+      "Otro contenedor (no aprovechables)"
+    ],
+    "indiceCorrecta": 2,
+    "explicacion": "El papel y el cartón contaminados con grasa no pueden reciclarse en la caneca blanca; van en otro contenedor.",
+    "categoria": "OTROS"
+  },
+  {
+    "enunciado": "¿Cómo conviene disponer una botella PET limpia antes de ponerla en la caneca blanca?",
+    "opciones": [
+      "Aplastarla para reducir volumen y ponerla limpia y seca",
+      "Llenarla con envolturas de paquetes",
+      "Romperla en pedazos pequeños"
+    ],
+    "indiceCorrecta": 0,
+    "explicacion": "Aplastar la botella limpia y vacía optimiza el espacio de almacenamiento y facilita el reciclaje sin mezclar materiales.",
+    "categoria": "PET"
+  },
+  {
+    "enunciado": "¿Cuál de estos residuos SÍ corresponde a la caneca verde?",
+    "opciones": [
+      "Un vaso de icopor usado",
+      "Restos de café molido y cáscaras de huevo",
+      "Una botella plástica de gaseosa"
+    ],
+    "indiceCorrecta": 1,
+    "explicacion": "El cuncho de café y las cáscaras de huevo son biodegradables y enriquecen el compost en la caneca verde.",
+    "categoria": "ORGANICO"
+  },
+  {
+    "enunciado": "Un paquete metalizado de papas fritas vacío, ¿en cuál contenedor va?",
+    "opciones": [
+      "Caneca blanca junto con las botellas PET",
+      "Caneca verde",
+      "Otro contenedor (no aprovechables)"
+    ],
+    "indiceCorrecta": 2,
+    "explicacion": "Los empaques multicapa metalizados con grasa o migas no son PET y en este punto van en otro contenedor.",
+    "categoria": "OTROS"
+  },
+  {
+    "enunciado": "¿Por qué es importante separar correctamente los residuos orgánicos de los plásticos PET?",
+    "opciones": [
+      "Porque los orgánicos sucios dañan la calidad del plástico reciclable y pierden valor para compostaje",
+      "Solo por estética de las canecas",
+      "No hay diferencia si luego se mezclan"
+    ],
+    "indiceCorrecta": 0,
+    "explicacion": "Mantener el PET limpio y los orgánicos sin plásticos evita la contaminación cruzada y aumenta la tasa real de aprovechamiento.",
+    "categoria": "PET"
+  },
+  {
+    "enunciado": "Tienes restos de hojas secas y cáscaras de manzana. ¿Qué contenedor corresponde?",
+    "opciones": [
+      "Caneca blanca",
+      "Caneca verde",
+      "Otro contenedor"
+    ],
+    "indiceCorrecta": 1,
+    "explicacion": "Las hojas y restos de frutas son materia orgánica aprovechable para la caneca verde.",
+    "categoria": "ORGANICO"
+  },
+  {
+    "enunciado": "Un tapabocas desechable usado, ¿dónde debes depositarlo?",
+    "opciones": [
+      "Caneca blanca",
+      "Caneca verde",
+      "Otro contenedor (residuos no aprovechables)"
+    ],
+    "indiceCorrecta": 2,
+    "explicacion": "Los elementos de protección desechables usados no son reciclables ni compostables y deben ir en otro contenedor.",
+    "categoria": "OTROS"
+  },
+  {
+    "enunciado": "Si una botella PET tiene etiqueta plástica y tapa, pero está limpia y escurrida, ¿puede ir en la caneca blanca?",
+    "opciones": [
+      "Sí, siempre que esté vacía, limpia y seca",
+      "No, debe ir a la caneca verde",
+      "No, nunca se reciclan botellas con tapa"
+    ],
+    "indiceCorrecta": 0,
+    "explicacion": "Lo esencial es que la botella PET esté vacía, limpia y escurrida para que no contamine el resto del material aprovechable.",
+    "categoria": "PET"
+  }
+]
